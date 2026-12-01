@@ -1,0 +1,290 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(
+        to bottom,
+        #061b16,
+        #0b3d2e,
+        #145c40
+    );
+    color: white;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: rgba(0, 0, 0, 0.3);
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #ffd700;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Home Section */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.content {
+    max-width: 750px;
+}
+
+.small-text {
+    color: #ffd700;
+    letter-spacing: 3px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(42px, 8vw, 75px);
+    color: #ffdf70;
+    text-shadow: 3px 3px 10px black;
+    margin-bottom: 15px;
+}
+
+.content h2 {
+    color: #ff6969;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-size: 19px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+/* Christmas Tree */
+
+.tree {
+    font-size: 100px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        transform: scale(1);
+        filter: drop-shadow(0 0 5px gold);
+    }
+
+    to {
+        transform: scale(1.1);
+        filter: drop-shadow(0 0 25px gold);
+    }
+}
+
+/* Countdown */
+
+.countdown {
+    margin: 20px 0;
+    color: #ffd700;
+}
+
+#timer {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+/* Buttons */
+
+button {
+    background: #c62828;
+    color: white;
+    border: 2px solid #ffd700;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ffd700;
+    color: #173b2c;
+    transform: scale(1.05);
+}
+
+#wish {
+    color: #ffe58a;
+    font-size: 20px;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.snow-btn {
+    background: #145c75;
+}
+
+/* 25 Days Challenge */
+
+.challenge {
+    padding: 45px 20px;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.25);
+    margin: 30px auto;
+    max-width: 1100px;
+    border-radius: 20px;
+}
+
+.challenge h2 {
+    color: #ffd700;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.challenge > p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+#progress {
+    color: #ffd700;
+    margin: 15px;
+}
+
+/* Progress Bar */
+
+.progress-bar {
+    width: 80%;
+    height: 15px;
+    background: #ddd;
+    border-radius: 20px;
+    margin: 15px auto 30px;
+    overflow: hidden;
+}
+
+#progressFill {
+    height: 100%;
+    width: 0%;
+    background: #ffd700;
+    transition: width 0.4s;
+}
+
+/* Task Cards */
+
+.task-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        auto-fit,
+        minmax(180px, 1fr)
+    );
+    gap: 15px;
+}
+
+.task-card {
+    background: #155b42;
+    border: 1px solid #ffd700;
+    border-radius: 12px;
+    padding: 18px 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.task-card:hover {
+    transform: translateY(-5px);
+    background: #23744e;
+}
+
+.task-card.completed {
+    background: #b58b25;
+    color: #102e20;
+    border-color: white;
+}
+
+.task-card h3 {
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.task-card.completed h3 {
+    color: #102e20;
+}
+
+.task-card p {
+    font-size: 14px;
+    margin: 0;
+}
+
+.task-card span {
+    display: block;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+    color: #ffd700;
+}
+
+/* Snow Animation */
+
+.snowflake {
+    position: fixed;
+    top: -10px;
+    color: white;
+    pointer-events: none;
+    animation: fall linear infinite;
+    z-index: 10;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 15px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .challenge h2 {
+        font-size: 23px;
+    }
+
+    .task-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

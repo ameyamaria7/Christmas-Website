@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Christmas Magic 2026</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>🎄 Christmas Magic</h2>
+        <a href="#home">Home</a>
+        <a href="#challenge">25 Days Challenge</a>
+    </nav>
+
+    <!-- Snow -->
+    <div id="snow"></div>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+
+        <div class="content">
+
+            <p class="small-text">
+                ✨ THE MOST WONDERFUL TIME OF THE YEAR ✨
+            </p>
+
+            <h1>Merry Christmas!</h1>
+
+            <h2>🎅 Ho Ho Ho! 🎅</h2>
+
+            <p class="description">
+                May your days be filled with love,
+                laughter, happiness and magical moments.
+            </p>
+
+            <div class="tree">🎄</div>
+
+            <!-- Countdown -->
+            <div class="countdown">
+                <h3>Countdown to Christmas</h3>
+                <p id="timer">Loading...</p>
+            </div>
+
+            <!-- Christmas Wish -->
+            <button onclick="showWish()">
+                🎁 Open Your Christmas Wish
+            </button>
+
+            <p id="wish"></p>
+
+            <button class="snow-btn" onclick="toggleSnow()">
+                ❄️ Toggle Snow
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- 25 Days Challenge -->
+    <section class="challenge" id="challenge">
+
+        <h2>🎄 25 Days of Christmas Challenge 🎄</h2>
+
+        <p>
+            Complete one little Christmas activity every day!
+        </p>
+
+        <h3 id="progress">
+            0 / 25 Tasks Completed
+        </h3>
+
+        <div class="progress-bar">
+            <div id="progressFill"></div>
+        </div>
+
+        <div class="task-grid" id="taskGrid"></div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with ❤️ | Merry Christmas 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
